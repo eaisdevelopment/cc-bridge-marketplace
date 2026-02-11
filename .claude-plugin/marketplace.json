@@ -1,4 +1,13 @@
 {
+  "name": "cc-bridge-marketplace",
+  "owner": {
+    "name": "Essential AI Solutions",
+    "email": "pavlo@essentialai.uk"
+  },
+  "metadata": {
+    "description": "Inter-session communication bridge for Claude Code",
+    "version": "1.0.0"
+  },
   "plugins": [
     {
       "name": "cc-bridge",
@@ -9,6 +18,8 @@
         "name": "Essential AI Solutions",
         "url": "https://essentialai.uk"
       },
+      "homepage": "https://github.com/eaisdevelopment/mcp-agent-bridge",
+      "category": "productivity",
       "tags": ["bridge", "inter-session", "multi-agent", "collaboration", "mcp"]
     }
   ]
