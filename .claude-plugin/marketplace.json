@@ -1,0 +1,15 @@
+{
+  "plugins": [
+    {
+      "name": "cc-bridge",
+      "source": "./plugins/cc-bridge",
+      "description": "Inter-session communication bridge for Claude Code. Enables real-time message exchange between separate Claude Code sessions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Essential AI Solutions",
+        "url": "https://essentialai.uk"
+      },
+      "tags": ["bridge", "inter-session", "multi-agent", "collaboration", "mcp"]
+    }
+  ]
+}
