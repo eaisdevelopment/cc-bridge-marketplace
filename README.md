@@ -19,6 +19,7 @@ Enables two or more Claude Code sessions to exchange messages in real time. Each
 - `/cc-bridge:register` - Register this session on the bridge
 - `/cc-bridge:status` - Check bridge status (peers, health, messages)
 - `/cc-bridge:send` - Send a message to another peer
+- `/cc-bridge:init` - Set up shared folder for multiple projects
 - `/cc-bridge:demo` - Set up a demo with sample projects
 
 **Skills:**
